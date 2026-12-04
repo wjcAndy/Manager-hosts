@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>HostsManager</AssemblyName>
+    <RootNamespace>HostsManager</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <StartupObject>HostsManager.ProgramProfiles</StartupObject>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="ProgramProfiles.cs" />
+    <Compile Include="MainFormProfiles.cs" />
+    <Compile Include="InputDialog.cs" />
+    <Compile Include="HostsServiceFinal.cs" />
+    <Compile Include="ProfileService.cs" />
+    <Compile Include="BackupSettings.cs" />
+  </ItemGroup>
+</Project>

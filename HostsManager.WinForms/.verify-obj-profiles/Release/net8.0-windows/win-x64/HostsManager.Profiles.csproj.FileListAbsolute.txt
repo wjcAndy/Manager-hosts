@@ -1,0 +1,15 @@
+D:\青铁\2、自动化运维文档\修改win主机hosts文件\HostsManager.WinForms\.verify-bin-profiles\HostsManager.exe
+D:\青铁\2、自动化运维文档\修改win主机hosts文件\HostsManager.WinForms\.verify-bin-profiles\HostsManager.deps.json
+D:\青铁\2、自动化运维文档\修改win主机hosts文件\HostsManager.WinForms\.verify-bin-profiles\HostsManager.runtimeconfig.json
+D:\青铁\2、自动化运维文档\修改win主机hosts文件\HostsManager.WinForms\.verify-bin-profiles\HostsManager.dll
+D:\青铁\2、自动化运维文档\修改win主机hosts文件\HostsManager.WinForms\.verify-bin-profiles\HostsManager.pdb
+D:\青铁\2、自动化运维文档\修改win主机hosts文件\HostsManager.WinForms\.verify-obj-profiles\Release\net8.0-windows\win-x64\HostsManager.Profiles.GeneratedMSBuildEditorConfig.editorconfig
+D:\青铁\2、自动化运维文档\修改win主机hosts文件\HostsManager.WinForms\.verify-obj-profiles\Release\net8.0-windows\win-x64\HostsManager.Profiles.AssemblyInfoInputs.cache
+D:\青铁\2、自动化运维文档\修改win主机hosts文件\HostsManager.WinForms\.verify-obj-profiles\Release\net8.0-windows\win-x64\HostsManager.Profiles.AssemblyInfo.cs
+D:\青铁\2、自动化运维文档\修改win主机hosts文件\HostsManager.WinForms\.verify-obj-profiles\Release\net8.0-windows\win-x64\HostsManager.Profiles.csproj.CoreCompileInputs.cache
+D:\青铁\2、自动化运维文档\修改win主机hosts文件\HostsManager.WinForms\.verify-obj-profiles\Release\net8.0-windows\win-x64\HostsManager.Profiles.sourcelink.json
+D:\青铁\2、自动化运维文档\修改win主机hosts文件\HostsManager.WinForms\.verify-obj-profiles\Release\net8.0-windows\win-x64\HostsManager.dll
+D:\青铁\2、自动化运维文档\修改win主机hosts文件\HostsManager.WinForms\.verify-obj-profiles\Release\net8.0-windows\win-x64\refint\HostsManager.dll
+D:\青铁\2、自动化运维文档\修改win主机hosts文件\HostsManager.WinForms\.verify-obj-profiles\Release\net8.0-windows\win-x64\HostsManager.pdb
+D:\青铁\2、自动化运维文档\修改win主机hosts文件\HostsManager.WinForms\.verify-obj-profiles\Release\net8.0-windows\win-x64\HostsManager.Profiles.genruntimeconfig.cache
+D:\青铁\2、自动化运维文档\修改win主机hosts文件\HostsManager.WinForms\.verify-obj-profiles\Release\net8.0-windows\win-x64\ref\HostsManager.dll

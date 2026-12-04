@@ -1,0 +1,74 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\青铁\\2、自动化运维文档\\修改win主机hosts文件\\HostsManager.WinForms\\HostsManager.Embedded.csproj": {}
+  },
+  "projects": {
+    "D:\\青铁\\2、自动化运维文档\\修改win主机hosts文件\\HostsManager.WinForms\\HostsManager.Embedded.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\青铁\\2、自动化运维文档\\修改win主机hosts文件\\HostsManager.WinForms\\HostsManager.Embedded.csproj",
+        "projectName": "HostsManager",
+        "projectPath": "D:\\青铁\\2、自动化运维文档\\修改win主机hosts文件\\HostsManager.WinForms\\HostsManager.Embedded.csproj",
+        "packagesPath": "C:\\Users\\13493\\.nuget\\packages\\",
+        "outputPath": "D:\\青铁\\2、自动化运维文档\\修改win主机hosts文件\\HostsManager.WinForms\\.verify-obj-embedded\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\13493\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows7.0": {
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App.WindowsForms": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files (x86)\\dotnet\\sdk\\8.0.425/PortableRuntimeIdentifierGraph.json"
+        }
+      },
+      "runtimes": {
+        "win-x64": {
+          "#import": []
+        }
+      }
+    }
+  }
+}

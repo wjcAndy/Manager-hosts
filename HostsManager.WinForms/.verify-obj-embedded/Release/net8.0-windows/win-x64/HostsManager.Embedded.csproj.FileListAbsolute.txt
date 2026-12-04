@@ -1,0 +1,5 @@
+D:\青铁\2、自动化运维文档\修改win主机hosts文件\HostsManager.WinForms\.verify-obj-embedded\Release\net8.0-windows\win-x64\HostsManager.Embedded.GeneratedMSBuildEditorConfig.editorconfig
+D:\青铁\2、自动化运维文档\修改win主机hosts文件\HostsManager.WinForms\.verify-obj-embedded\Release\net8.0-windows\win-x64\HostsManager.Embedded.AssemblyInfoInputs.cache
+D:\青铁\2、自动化运维文档\修改win主机hosts文件\HostsManager.WinForms\.verify-obj-embedded\Release\net8.0-windows\win-x64\HostsManager.Embedded.AssemblyInfo.cs
+D:\青铁\2、自动化运维文档\修改win主机hosts文件\HostsManager.WinForms\.verify-obj-embedded\Release\net8.0-windows\win-x64\HostsManager.Embedded.csproj.CoreCompileInputs.cache
+D:\青铁\2、自动化运维文档\修改win主机hosts文件\HostsManager.WinForms\.verify-obj-embedded\Release\net8.0-windows\win-x64\HostsManager.Embedded.sourcelink.json

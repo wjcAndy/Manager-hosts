@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "NEzmLMKmEnU=",
+  "success": true,
+  "projectFilePath": "D:\\青铁\\2、自动化运维文档\\修改win主机hosts文件\\HostsManager.WinForms\\HostsManager.Profiles.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\13493\\.nuget\\packages\\microsoft.net.illink.tasks\\8.0.31\\microsoft.net.illink.tasks.8.0.31.nupkg.sha512",
+    "C:\\Users\\13493\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x64\\8.0.31\\microsoft.netcore.app.runtime.win-x64.8.0.31.nupkg.sha512",
+    "C:\\Users\\13493\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x64\\8.0.31\\microsoft.windowsdesktop.app.runtime.win-x64.8.0.31.nupkg.sha512",
+    "C:\\Users\\13493\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x64\\8.0.31\\microsoft.aspnetcore.app.runtime.win-x64.8.0.31.nupkg.sha512"
+  ],
+  "logs": []
+}
